@@ -3,8 +3,8 @@
 'use strict';
 
 /* ---------------- constants & helpers ---------------- */
-const DATA_BASE = 'https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data';
-const REPO_URL = 'https://github.com/Edsel-Rahimi/Ariston';
+const DATA_BASE = 'https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data';
+const REPO_URL = 'https://github.com/EPODONIOSz/ARISTON';
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const fmt = n => (n == null ? '—' : Number(n).toLocaleString('en-US'));

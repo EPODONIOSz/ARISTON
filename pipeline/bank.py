@@ -45,7 +45,7 @@ import urllib.request
 BANK_VERSION = 1
 BANK_URL = os.environ.get(
     "ARISTON_BANK_URL",
-    "https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/bank.json")
+    "https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/bank.json")
 
 # ------------------------------------------------------------ live knobs --
 # Defaults (env-overridable, panel-overridable — see load_pipeline_cfg below).

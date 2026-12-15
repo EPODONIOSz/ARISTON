@@ -36,10 +36,10 @@
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
-const REPO = 'Edsel-Rahimi/Ariston';
+const REPO = 'EPODONIOSz/ARISTON';
 const RAW = 'https://raw.githubusercontent.com/' + REPO + '/data/';
 const CDN = 'https://cdn.jsdelivr.net/gh/' + REPO + '@data/';
-const PAGES = 'https://edsel-rahimi.github.io/Ariston/';
+const PAGES = 'https://epodoniosz.github.io/ARISTON/';
 
 const FILE_TTL_SEC = 600;   // data-branch file cache (KV)
 const STATS_TTL_SEC = 120;  // stats.json cache (KV) — D10.1/B2: short, the run timestamp must track the live run
@@ -1379,7 +1379,7 @@ async function lateRunCheck(env) {
     const u = await getUser(env, id);
     const lang = (u && u.lang) || 'fa';
     await sendMessage(env, id, t(lang, 'late_run', { min: Math.round(ageMin), run: gen.slice(0, 16).replace('T', ' ') })
-      + '\n🔗 github.com/Edsel-Rahimi/Ariston/actions').catch(() => null);
+      + '\n🔗 github.com/EPODONIOSz/ARISTON/actions').catch(() => null);
   }
   await kvPut(env, 'late:gen', gen, 172800);
   await kvPut(env, 'late:alert', new Date().toISOString(), 172800);
@@ -3488,7 +3488,7 @@ panel-configured URL, signed with <code>x-ariston-sign: sha256=HMAC(secret, body
 <h2>Etiquette</h2>
 <p class="note">CORS: <code>*</code> · Cache-friendly · Best-effort limit ${API_RATE_LIMIT} req/IP/min
 (exceed → HTTP 429). Data © Ariston pipeline — attribution appreciated:
-<a href="https://github.com/Edsel-Rahimi/Ariston">github.com/Edsel-Rahimi/Ariston</a></p>
+<a href="https://github.com/EPODONIOSz/ARISTON">github.com/EPODONIOSz/ARISTON</a></p>
 </main></body></html>`;
 
 /* ─────────── D4 — brand card as REAL PNG (Telegram rejects SVG photos) ───────
@@ -3984,8 +3984,8 @@ body.light .fsearch{background:rgba(255,253,246,.8)}
   <div class="sub" id="subCard">…</div>
 
   <footer>
-    <a href="https://edsel-rahimi.github.io/Ariston/" target="_blank" id="ftSite">PAGES</a>
-    <a href="https://github.com/Edsel-Rahimi/Ariston" target="_blank">GITHUB</a>
+    <a href="https://epodoniosz.github.io/ARISTON/" target="_blank" id="ftSite">PAGES</a>
+    <a href="https://github.com/EPODONIOSz/ARISTON" target="_blank">GITHUB</a>
     <span>D12.0 · V5.0</span>
   </footer>
 </div>

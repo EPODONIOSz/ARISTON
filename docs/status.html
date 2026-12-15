@@ -88,9 +88,9 @@ h1 .n{font-family:var(--mono);font-size:10px;color:var(--dim);font-weight:400}
 <script>
 (function(){
 'use strict';
-var DATA = 'https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/stats.json';
+var DATA = 'https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/stats.json';
 var WORKER = 'https://ariston-bot.ariston-vbot.workers.dev/api/v1/stats';
-var ACTIONS = 'https://api.github.com/repos/Edsel-Rahimi/Ariston/actions/runs?per_page=5';
+var ACTIONS = 'https://api.github.com/repos/EPODONIOSz/ARISTON/actions/runs?per_page=5';
 var el = function(id){ return document.getElementById(id); };
 var fmt = function(n){ return (n == null ? '—' : Number(n).toLocaleString('en-US')); };
 function ageMin(iso){ try { return (Date.now() - new Date(iso).getTime()) / 60000; } catch(e){ return NaN; } }

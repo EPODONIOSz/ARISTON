@@ -18,7 +18,7 @@ from fontTools.pens.transformPen import TransformPen
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FONTS = ROOT / "assets" / "fonts"
-RAW = "https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data"
+RAW = "https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data"
 
 
 def n(v):

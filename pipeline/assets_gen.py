@@ -28,7 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 DIST = ROOT / "dist"
 
-REPO = "Edsel-Rahimi/Ariston"
+REPO = "EPODONIOSz/ARISTON"
 RAW = f"https://raw.githubusercontent.com/{REPO}/data"
 
 

@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Edsel-Rahimi/Ariston/stargazers"><img src="https://img.shields.io/github/stars/Edsel-Rahimi/Ariston?style=flat&color=C9A24A&labelColor=14110C" alt="Stars"></a>
-  <a href="https://github.com/Edsel-Rahimi/Ariston/actions/workflows/pipeline.yml"><img src="https://img.shields.io/github/actions/workflow/status/Edsel-Rahimi/Ariston/pipeline.yml?branch=main&label=pipeline&color=7A8450&labelColor=14110C" alt="Pipeline"></a>
-  <img src="https://img.shields.io/github/last-commit/Edsel-Rahimi/Ariston/data?label=data%20refresh&color=C9A24A&labelColor=14110C" alt="Data refresh">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Edsel-Rahimi/Ariston?color=C0C6CC&labelColor=14110C" alt="License"></a>
+  <a href="https://github.com/EPODONIOSz/ARISTON/stargazers"><img src="https://img.shields.io/github/stars/EPODONIOSz/ARISTON?style=flat&color=C9A24A&labelColor=14110C" alt="Stars"></a>
+  <a href="https://github.com/EPODONIOSz/ARISTON/actions/workflows/pipeline.yml"><img src="https://img.shields.io/github/actions/workflow/status/EPODONIOSz/ARISTON/pipeline.yml?branch=main&label=pipeline&color=7A8450&labelColor=14110C" alt="Pipeline"></a>
+  <img src="https://img.shields.io/github/last-commit/EPODONIOSz/ARISTON/data?label=data%20refresh&color=C9A24A&labelColor=14110C" alt="Data refresh">
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/EPODONIOSz/ARISTON?color=C0C6CC&labelColor=14110C" alt="License"></a>
 </p>
 
 <p align="center">
@@ -37,11 +37,11 @@
 
 ```text
 # best quality — gold tier
-https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt
+https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/gold.txt
 # balanced (recommended) — everything healthy this run
-https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/validated.txt
+https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/validated.txt
 # everything — the full unique pool
-https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/nodes.txt
+https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/nodes.txt
 ```
 
 **在手机上？** 扫描其中一个二维码：
@@ -57,27 +57,27 @@ https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/nodes.txt
 这些文件不是不同来源；它们是**同一个去重后的节点池**，按“健康证据多少”过滤而成。点击卡片或按钮：
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-gold.svg"><img src="assets/light/tier-gold.svg" width="420" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/gold.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-gold.svg"><img src="assets/light/tier-gold.svg" width="420" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/gold.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/gold.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/silver.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-silver.svg"><img src="assets/light/tier-silver.svg" width="420" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/silver.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/silver.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/silver.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-silver.svg"><img src="assets/light/tier-silver.svg" width="420" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/silver.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/silver.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/validated.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-validated.svg"><img src="assets/light/tier-validated.svg" width="420" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/validated.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/validated.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/validated.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-validated.svg"><img src="assets/light/tier-validated.svg" width="420" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/validated.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/validated.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/all.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-all.svg"><img src="assets/light/tier-all.svg" width="420" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/all.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/all.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/all.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tier-all.svg"><img src="assets/light/tier-all.svg" width="420" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/all.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-text.svg"><img src="assets/light/btn-text.svg" width="120" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/all.b64"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-b64.svg"><img src="assets/light/btn-b64.svg" width="120" alt=""></picture></a>
 </p>
 
 ## Ready-made client configs
@@ -85,8 +85,8 @@ https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/nodes.txt
 由最近一次运行的存活节点生成，优选在前——点击卡片即可打开文件：
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/mihomo.yaml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/client-mihomo.svg"><img src="assets/light/client-mihomo.svg" width="340" alt="mihomo.yaml"></picture></a>&nbsp;
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/singbox.json"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/client-singbox.svg"><img src="assets/light/client-singbox.svg" width="340" alt="singbox.json"></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/mihomo.yaml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/client-mihomo.svg"><img src="assets/light/client-mihomo.svg" width="340" alt="mihomo.yaml"></picture></a>&nbsp;
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/singbox.json"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/client-singbox.svg"><img src="assets/light/client-singbox.svg" width="340" alt="singbox.json"></picture></a>
 </p>
 
 <details>
@@ -107,7 +107,7 @@ https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/nodes.txt
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/proof.svg"><img src="assets/light/proof.svg" width="100%" alt="proof"></picture>
 </p>
 
-大多数仓库只显示一个大数字，让你自己去猜。Ariston 反其道而行：**实测并展示真实数字。**每个节点的完整历史在 [`results.json`](https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/results.json)；上方卡片每 30 分钟刷新。
+大多数仓库只显示一个大数字，让你自己去猜。Ariston 反其道而行：**实测并展示真实数字。**每个节点的完整历史在 [`results.json`](https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/results.json)；上方卡片每 30 分钟刷新。
 
 这是一次完整运行的全过程——从采集到的原始体量到黄金层级。柱条采用平方根比例以便看清漏斗，数字是真实值：
 
@@ -120,17 +120,17 @@ https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/nodes.txt
 IP 属于伊朗网络的节点单独发布——国内流量通常更免费、更快速。分流依据 ASN 表（网络归属），而不是地理猜测。**点击卡片打开对应网络的文件：**
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/irancell.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-irancell.svg"><img src="assets/light/op-irancell.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/mci.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-mci.svg"><img src="assets/light/op-mci.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/tci.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-tci.svg"><img src="assets/light/op-tci.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/rightel.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-rightel.svg"><img src="assets/light/op-rightel.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/pishgaman.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-pishgaman.svg"><img src="assets/light/op-pishgaman.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/shatel.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-shatel.svg"><img src="assets/light/op-shatel.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/mobinnet.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-mobinnet.svg"><img src="assets/light/op-mobinnet.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/asiatech.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-asiatech.svg"><img src="assets/light/op-asiatech.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/parsonline.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-parsonline.svg"><img src="assets/light/op-parsonline.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/respina.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-respina.svg"><img src="assets/light/op-respina.svg" width="250" alt=""></picture></a>
-  <a href="https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/by-operator/ir-other.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-ir-other.svg"><img src="assets/light/op-ir-other.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/irancell.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-irancell.svg"><img src="assets/light/op-irancell.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/mci.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-mci.svg"><img src="assets/light/op-mci.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/tci.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-tci.svg"><img src="assets/light/op-tci.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/rightel.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-rightel.svg"><img src="assets/light/op-rightel.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/pishgaman.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-pishgaman.svg"><img src="assets/light/op-pishgaman.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/shatel.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-shatel.svg"><img src="assets/light/op-shatel.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/mobinnet.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-mobinnet.svg"><img src="assets/light/op-mobinnet.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/asiatech.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-asiatech.svg"><img src="assets/light/op-asiatech.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/parsonline.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-parsonline.svg"><img src="assets/light/op-parsonline.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/respina.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-respina.svg"><img src="assets/light/op-respina.svg" width="250" alt=""></picture></a>
+  <a href="https://raw.githubusercontent.com/EPODONIOSz/ARISTON/data/by-operator/ir-other.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/op-ir-other.svg"><img src="assets/light/op-ir-other.svg" width="250" alt=""></picture></a>
 </p>
 
 > 文件为空表示上一次运行在该网络上没有发现节点——不是文件损坏。
