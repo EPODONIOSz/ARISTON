@@ -1535,9 +1535,13 @@ async function dailyChannelCard(env, force = false) {
   const dailyTime = String(await kvGet(env, "ch:daily_time") || "").trim();
   const tn = tehranNow();
   if (dailyTime && /^([01]?\d|2[0-3]):[0-5]\d$/.test(dailyTime)) {
-    if (await kvGet(env, "ch:last_daily_day") === tn.day) return;
-    const dp = dailyTime.split(":").map((x) => parseInt(x, 10) || 0);
-    if (!force && tn.h * 60 + tn.m < dp[0] * 60 + dp[1]) return;
+    /* force («پست فوری: کارت») always sends and marks today — the scheduled
+       send for today is then naturally suppressed (one post per day). */
+    if (!force) {
+      if (await kvGet(env, "ch:last_daily_day") === tn.day) return;
+      const dp = dailyTime.split(":").map((x) => parseInt(x, 10) || 0);
+      if (tn.h * 60 + tn.m < dp[0] * 60 + dp[1]) return;
+    }
   } else {
     if (inQuietHours(cfg)) return;
     if (!force) {
@@ -1623,13 +1627,13 @@ async function dailyChannelCard(env, force = false) {
   }
 }
 __name(dailyChannelCard, "dailyChannelCard");
-async function channelDigest(env) {
+async function channelDigest(env, force = false) {
   const cfg = await getCfg(env);
   if (cfg.digest_enabled === false) return;
   /* D12.6 — in «daily_time» mode the digest cadence merges into the single
      daily card post (same channel, one message at the chosen hour). The
-     «پست فوری: گزارش» button and the test preview still send on demand. */
-  if (/^([01]?\d|2[0-3]):[0-5]\d$/.test(String(await kvGet(env, "ch:daily_time") || "").trim())) return;
+     «پست فوری: گزارش» button (force) and the test preview still send on demand. */
+  if (!force && /^([01]?\d|2[0-3]):[0-5]\d$/.test(String(await kvGet(env, "ch:daily_time") || "").trim())) return;
   if (inQuietHours(cfg)) return;
   const chan = env.CHANNEL_ID || await kvGet(env, "meta:channel");
   if (!chan) return;
@@ -2946,7 +2950,7 @@ async function adminPostNow(env, body, tgUser) {
   if (kind === "card") await dailyChannelCard(env, true);
   else {
     await kvDel(env, "ch:last_post");
-    await channelDigest(env);
+    await channelDigest(env, true);
   }
   await audit(env, tgUser, "post_now", kind);
   return Response.json({ ok: true, kind });
