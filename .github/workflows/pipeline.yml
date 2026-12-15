@@ -20,7 +20,9 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  XRAY_VERSION: "26.10.29"
+  XRAY_VERSION: "26.11.9"      # m12.1 — v26.10.29 never existed as a tag (404 on fresh
+                               # runners; the old repo never noticed because the Actions
+                               # cache still served bin/ under the bogus key)
   SINGBOX_VERSION: "1.14.4"
 
 jobs:
