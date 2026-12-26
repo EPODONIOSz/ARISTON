@@ -1,0 +1,1 @@
+vless://0486bb9e-504d-4cce-9844-a465838b3b38@5.106.4.1:2053?alpn=h2%2Chttp/1.1&encryption=none&fp=chrome&host=mci.ir&path=YLggWun&security=tls&sni=mci.ir&type=ws#@Ariston_ch
